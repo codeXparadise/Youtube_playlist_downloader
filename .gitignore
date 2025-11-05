@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Local configuration
+config.json
+
+# Downloaded data
+Downloads/
+downloads/
+logs/
+**/.download_state.json
+
+# Editor + OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
